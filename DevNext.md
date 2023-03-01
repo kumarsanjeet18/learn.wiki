@@ -16,8 +16,8 @@ graph TB
   Node1[Node 1] --> Node2[Node 2]
   Node2 --> SubGraph1[Jump to SubGraph1]
   SubGraph1 --> FinalThing[Final Thing]
-end
-  note right of SubGraph1: This is a comment beside the flowchart
 
+  note right of SubGraph1: This is a comment beside the flowchart
+end
 ```
 ```
