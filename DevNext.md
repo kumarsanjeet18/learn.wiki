@@ -10,7 +10,8 @@ graph TB
   SubGraph1Flow -- Choice1 --> DoChoice1
   SubGraph1Flow -- Choice2 --> DoChoice2
   end
-%% hello
+  note right of Choice1: This is a comment beside the flowchart
+
 
   subgraph "Main Graph"
   Node1[Node 1] --> Node2[Node 2]
