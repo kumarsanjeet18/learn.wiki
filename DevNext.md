@@ -1,6 +1,5 @@
-```HTML
-<div style="background-color:yellow">
-Welcome To Devnext ✌🏼 
 
-</div>
+<span style="color:red">Welcome To Devnext ✌🏼 
+</span>
+
 
