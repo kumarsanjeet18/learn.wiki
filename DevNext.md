@@ -1,6 +1,6 @@
 Welcome To Devnext ✌🏼 
 
-```markdown
+
 ```mermaid
 graph TB
 
