@@ -10,7 +10,6 @@ graph TB
   SubGraph1Flow -- Choice1 --> DoChoice1
   SubGraph1Flow -- Choice2 --> DoChoice2
   end
-  note right of Choice1: This is a comment beside the flowchart
 
 
   subgraph "Main Graph"
@@ -18,5 +17,7 @@ graph TB
   Node2 --> SubGraph1[Jump to SubGraph1]
   SubGraph1 --> FinalThing[Final Thing]
 end
+  note right of Choice1: This is a comment beside the flowchart
+
 ```
 ```
